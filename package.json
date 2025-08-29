@@ -1,0 +1,16 @@
+{
+  "name": "aryaman_bajaj_finserv_api",
+  "version": "1.0.0",
+  "description": "Bajaj Api made by Aryaman Suvarna 22BBS0021",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node": "^22.19.0",
+    "node-bin-setup": "^1.1.4"
+  },
+  "scripts": {
+    "test": "node index.js"
+  },
+  "author": "Aryaman Suvarna",
+  "license": "ISC"
+}
